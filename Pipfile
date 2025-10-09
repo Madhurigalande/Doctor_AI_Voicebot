@@ -5,6 +5,11 @@ name = "pypi"
 
 [packages]
 groq = "*"
+speechrecognition = "*"
+pydub = "*"
+gtts = "*"
+elevenlabs = "*"
+gradio = "*"
 
 [dev-packages]
 
